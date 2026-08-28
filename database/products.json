@@ -1,0 +1,73 @@
+[
+    {
+        "product_name": "Moisturizer Bundle",
+        "description": "Complete skincare set for deeb hydration",
+        "old_price": "4500",
+        "price": "4000",
+        "image_url": "assets\/images\/offer.jpg",
+        "status": "active",
+        "is_sale": true
+    },
+    {
+        "product_name": "Natural Moisturizing Factors + HA",
+        "description": "Surface hydration formula with amino acids",
+        "price": "1000",
+        "image_url": "assets\/images\/moisturizer.jpg"
+    },
+    {
+        "product_name": "Squalane Cleanser",
+        "description": "Squalane Based Face Cleanser and Makeup Remover",
+        "price": "800",
+        "old_price": "1000",
+        "image_url": "assets\/images\/skin c.jpg",
+        "is_sale": true
+    },
+    {
+        "product_name": "Serum Foundation",
+        "description": "Lightweight serum foundation with a natural finish",
+        "price": "1000",
+        "image_url": "assets\/images\/skin s.jpg"
+    },
+    {
+        "product_name": "Salicylic Acid 2% Solution",
+        "description": "Blemish-targeting serum with salicylic acid",
+        "price": "1510",
+        "image_url": "assets\/images\/skin sa.jpg"
+    },
+    {
+        "product_name": "Ultimate Skincare Serum Set",
+        "description": "Complate mulit-action set including Hyaluronic Acid, Peeling solution, and Niacinamide for deep hydration",
+        "price": "2100",
+        "old_price": "2520",
+        "image_url": "assets\/images\/skin.jpg",
+        "is_sale": true
+    },
+    {
+        "product_name": "Niacinamide 10% + Zinc 1%",
+        "description": "High-strength vitamin and mineral blemish formula designed to reduce the appearance",
+        "price": "1599",
+        "image_url": "assets\/images\/skin n.jpg"
+    },
+    {
+        "product_name": "AHA 30% + BHA 2% Peeling Solution",
+        "description": "10-minute exfoliating facial with alpha and beta hydroxy acids tohelp fight blemishes",
+        "price": "1500",
+        "image_url": "assets\/images\/skin a.jpg"
+    },
+    {
+        "product_name": "Glycolic Acid 7% Toning Solution",
+        "description": "Exfoliating resurfacting toner with 7% glycolic acid to help improve skin clarity ",
+        "price": "2500",
+        "old_price": "3000",
+        "image_url": "assets\/images\/skin g.jpg",
+        "is_sale": true
+    },
+    {
+        "product_name": " The Ordinary Caffeine Solution 5% + EGCG",
+        "price": "1200",
+        "description": "A concentrated serum with EGCG and high-solubility caffeine to help reduce the appearance of eye contour pigmentation",
+        "image_url": "https:\/\/images.unsplash.com\/photo-1681907426484-51e29e6e5e0c?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "is_sale": false,
+        "old_price": ""
+    }
+]
